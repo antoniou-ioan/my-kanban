@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Kanban Board</title>
+</head>
+<body>
+    <div class="header">
+        <h1>Kanban Board</h1>
+        <input type="text" id="input">
+        <button onclick="addTaskBtn()">Add</button>
+    </div>
+    <div class="flexbox-container">
+        <div><p>Todo:</p></div>
+        <div><p>Doing:</p></div>
+        <div><p>Done:</p></div>
+    </div>
+    <div class="flexbox-container">
+        <div id="todo-list" class="flex-item"></div>
+        <div id="doing-list" class="flex-item"></div>
+        <div id="done-list" class="flex-item"></div>
+    </div>
+    <script src="kanban.js"></script>
+</body>
+</html>
+
+
