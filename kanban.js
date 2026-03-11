@@ -1,9 +1,5 @@
 
-let todo = [
-    {id:1, desc: "eat", deadline: "10/3/2026"},
-    {id:2, desc: "sleep", deadline: "10/3/2026"},
-    {id:3, desc: "code", deadline: "10/3/2026"}
-];
+let todo = [];
 let doing = [];
 let done = [];
 
