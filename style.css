@@ -1,0 +1,41 @@
+body {
+    font-family: monospace;
+    font-size: 2rem;
+    background-color: #F3E3D0;
+}
+
+.header {
+    text-align: center  ;
+    margin-bottom: 2rem;
+}
+
+.flexbox-container{
+    display: flex;
+    justify-content: space-around;
+    background-color: #81A6C6;
+    border-radius: 20px;
+}
+
+.flex-item {
+    border-style: dashed;
+    min-width: 180px;
+    min-height: 180px;
+    text-align: left;
+    border-radius: 20px;
+    background-color: #AACDDC;
+}
+
+ul {
+    list-style: none;
+}
+
+.flex-item button {
+    border-style: none;
+    border-radius: 20px;
+}
+
+.deleteBtn{
+    border-style: none;
+    border-radius: 20px;
+    background-color: red;
+}
